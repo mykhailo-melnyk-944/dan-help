@@ -18,6 +18,8 @@ Neoficiální fanouškovský web o hrách CD PROJEKT RED. Školní projekt MSI3 
 
 ## Dokumentace
 
+**K obhajobě:** [OBHAJOBA.pdf](OBHAJOBA.pdf) – přehled souborů, splnění zadání a odpovědi na otázky (vytvoří se příkazem `python scripts/sestav_pdf.py` z `docs/OBHAJOBA.md`).
+
 1. [Přehled a lokální spuštění](docs/LOKALNI-TESTOVANI.md)
 2. [Jak to funguje](docs/JAK-TO-FUNGUJE.md)
 3. [Splnění zadání](docs/SPLNENI-ZADANI.md)
