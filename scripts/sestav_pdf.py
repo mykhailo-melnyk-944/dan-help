@@ -37,6 +37,7 @@ def main():
     parser.add_argument("vystup", nargs="?", default="OBHAJOBA.pdf")
     args = parser.parse_args()
     zdroj = KOREN / args.vstup
+    nazev = zdroj.read_text(encoding="utf-8").splitlines()[0].lstrip("# ").strip()
     telo = markdown.markdown(
         zdroj.read_text(encoding="utf-8"),
         extensions=["tables", "fenced_code", "codehilite"],
@@ -58,7 +59,7 @@ def main():
                 print_background=True,
                 display_header_footer=True,
                 header_template="<span></span>",
-                footer_template='<div style="width:100%;font-size:8pt;color:#777;text-align:center;font-family:sans-serif">Medailon – podklady k obhajobě · <span class="pageNumber"></span> / <span class="totalPages"></span></div>',
+                footer_template='<div style="width:100%;font-size:8pt;color:#777;text-align:center;font-family:sans-serif">' + nazev + ' · <span class="pageNumber"></span> / <span class="totalPages"></span></div>',
                 margin={"top": "16mm", "bottom": "18mm", "left": "17mm", "right": "17mm"},
             )
             prohlizec.close()

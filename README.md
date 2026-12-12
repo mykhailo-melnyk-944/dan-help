@@ -18,6 +18,8 @@ Neoficiální fanouškovský web o hrách CD PROJEKT RED. Školní projekt MSI3 
 
 ## Dokumentace
 
+**Velký průvodce pro začátečníky:** [PRUVODCE.pdf](PRUVODCE.pdf) – vysvětluje všechno od základů (vytvoří se příkazem `python scripts/sestav_pdf.py docs/PRUVODCE.md PRUVODCE.pdf`).
+
 **K obhajobě:** [OBHAJOBA.pdf](OBHAJOBA.pdf) – přehled souborů, splnění zadání a odpovědi na otázky (vytvoří se příkazem `python scripts/sestav_pdf.py` z `docs/OBHAJOBA.md`).
 
 1. [Přehled a lokální spuštění](docs/LOKALNI-TESTOVANI.md)
