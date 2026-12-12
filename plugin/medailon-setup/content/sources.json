@@ -1,0 +1,117 @@
+{
+  "skupiny": {
+    "zaklinac-3": "Zaklínač 3: Divoký hon",
+    "zaklinac-4": "Zaklínač 4",
+    "cyberpunk": "Cyberpunk 2077"
+  },
+  "obrazky": [
+    {
+      "soubor": "zaklinac-3-velen-krajina.webp",
+      "skupina": "zaklinac-3",
+      "sem_patri": "krajina Velenu při západu slunce",
+      "alt": "Bažinatá krajina Velenu se starým mlýnem při západu slunce",
+      "popisek": "Velen, kraj bažin a vypálených vesnic",
+      "zdroj": "Zástupný obrázek, nahradit vlastním snímkem z fotorežimu hry The Witcher 3: Wild Hunt – Remastered",
+      "zastupny": true
+    },
+    {
+      "soubor": "zaklinac-3-novigrad.webp",
+      "skupina": "zaklinac-3",
+      "sem_patri": "pohled na Novigrad z přístavu",
+      "alt": "Střechy a věže svobodného města Novigrad nad přístavem",
+      "popisek": "Novigrad, největší město Severních království",
+      "zdroj": "Zástupný obrázek, nahradit vlastním snímkem z fotorežimu hry The Witcher 3: Wild Hunt – Remastered",
+      "zastupny": true
+    },
+    {
+      "soubor": "zaklinac-3-toussaint.webp",
+      "skupina": "zaklinac-3",
+      "sem_patri": "vinice v Toussaintu",
+      "alt": "Slunné vinice a zámek v knížectví Toussaint",
+      "popisek": "Toussaint z rozšíření O víně a krvi",
+      "zdroj": "Zástupný obrázek, nahradit vlastním snímkem z fotorežimu hry The Witcher 3: Wild Hunt – Remastered",
+      "zastupny": true
+    },
+    {
+      "soubor": "zaklinac-3-souboj.webp",
+      "skupina": "zaklinac-3",
+      "sem_patri": "Geralt v souboji s netvorem",
+      "alt": "Geralt s taseným stříbrným mečem proti netvorovi",
+      "popisek": "Geralt z Rivie při zakázce",
+      "zdroj": "Zástupný obrázek, nahradit vlastním snímkem z fotorežimu hry The Witcher 3: Wild Hunt – Remastered",
+      "zastupny": true
+    },
+    {
+      "soubor": "zaklinac-4-ciri-kelpie.webp",
+      "skupina": "zaklinac-4",
+      "sem_patri": "Ciri s koněm Kelpie",
+      "alt": "Ciri vede koně Kelpie horskou stezkou",
+      "popisek": "Ciri a Kelpie z tech dema v Unreal Engine 5",
+      "zdroj": "Zástupný obrázek, nahradit oficiálním tiskovým materiálem z press.cdprojektred.com (The Witcher 4)",
+      "zastupny": true
+    },
+    {
+      "soubor": "zaklinac-4-kovir-hory.webp",
+      "skupina": "zaklinac-4",
+      "sem_patri": "hory a lesy Koviru",
+      "alt": "Zasněžené hory a husté jehličnaté lesy Koviru",
+      "popisek": "Kovir, poprvé ve hrách ze světa Zaklínače",
+      "zdroj": "Zástupný obrázek, nahradit oficiálním tiskovým materiálem z press.cdprojektred.com (The Witcher 4)",
+      "zastupny": true
+    },
+    {
+      "soubor": "zaklinac-4-valdrest.webp",
+      "skupina": "zaklinac-4",
+      "sem_patri": "přístavní město Valdrest",
+      "alt": "Rušné ulice a přístav města Valdrest",
+      "popisek": "Valdrest, přístavní město v Koviru",
+      "zdroj": "Zástupný obrázek, nahradit oficiálním tiskovým materiálem z press.cdprojektred.com (The Witcher 4)",
+      "zastupny": true
+    },
+    {
+      "soubor": "zaklinac-4-trailer.webp",
+      "skupina": "zaklinac-4",
+      "sem_patri": "záběr z traileru World on the Brink",
+      "alt": "Ciri jako zaklínačka v záběru z filmového traileru",
+      "popisek": "Trailer World on the Brink z The Game Awards 2026",
+      "zdroj": "Zástupný obrázek, nahradit oficiálním tiskovým materiálem z press.cdprojektred.com (The Witcher 4)",
+      "zastupny": true
+    },
+    {
+      "soubor": "cyberpunk-night-city.webp",
+      "skupina": "cyberpunk",
+      "sem_patri": "noční panorama Night City",
+      "alt": "Mrakodrapy a neonová světla Night City v noci",
+      "popisek": "Night City, megaměsto budoucnosti",
+      "zdroj": "Zástupný obrázek, nahradit vlastním snímkem z fotorežimu hry Cyberpunk 2077",
+      "zastupny": true
+    },
+    {
+      "soubor": "cyberpunk-dogtown.webp",
+      "skupina": "cyberpunk",
+      "sem_patri": "ulice čtvrti Dogtown",
+      "alt": "Zchátralé ulice uzavřené čtvrti Dogtown",
+      "popisek": "Dogtown z rozšíření Phantom Liberty",
+      "zdroj": "Zástupný obrázek, nahradit vlastním snímkem z fotorežimu hry Cyberpunk 2077",
+      "zastupny": true
+    },
+    {
+      "soubor": "cyberpunk-v-auto.webp",
+      "skupina": "cyberpunk",
+      "sem_patri": "V u auta v Badlands",
+      "alt": "Postava V stojí u auta v poušti Badlands",
+      "popisek": "Badlands, poušť za hranicemi města",
+      "zdroj": "Zástupný obrázek, nahradit vlastním snímkem z fotorežimu hry Cyberpunk 2077",
+      "zastupny": true
+    },
+    {
+      "soubor": "cyberpunk-trh.webp",
+      "skupina": "cyberpunk",
+      "sem_patri": "pouliční trh v dešti",
+      "alt": "Pouliční trh se stánky a neonovými nápisy v dešti",
+      "popisek": "Pouliční trh v centru Night City",
+      "zdroj": "Zástupný obrázek, nahradit vlastním snímkem z fotorežimu hry Cyberpunk 2077",
+      "zastupny": true
+    }
+  ]
+}

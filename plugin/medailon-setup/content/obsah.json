@@ -1,0 +1,88 @@
+{
+  "stranky": [
+    {"slug": "uvod", "nazev": "Úvod", "soubor": "stranky/uvod.html", "poradi": 1, "uvodni": true},
+    {"slug": "zaklinac-4", "nazev": "Zaklínač 4", "soubor": "stranky/zaklinac-4.html", "poradi": 2},
+    {"slug": "saga-zaklinac", "nazev": "Sága Zaklínač", "soubor": "stranky/saga-zaklinac.html", "poradi": 3},
+    {"slug": "cyberpunk-a-budoucnost", "nazev": "Cyberpunk a budoucnost", "soubor": "stranky/cyberpunk-a-budoucnost.html", "poradi": 4},
+    {"slug": "studio", "nazev": "Studio", "soubor": "stranky/studio.html", "poradi": 5},
+    {"slug": "galerie", "nazev": "Galerie", "soubor": "stranky/galerie.html", "poradi": 6},
+    {"slug": "novinky", "nazev": "Novinky", "soubor": "stranky/novinky.html", "poradi": 7, "prispevky": true},
+    {"slug": "kontakt", "nazev": "Kontakt", "soubor": "stranky/kontakt.html", "poradi": 8},
+    {"slug": "zdroje", "nazev": "Zdroje a info", "soubor": "stranky/zdroje.html", "poradi": 9, "ochrana_udaju": true}
+  ],
+  "kategorie": [
+    {"slug": "zaklinac", "nazev": "Zaklínač", "popis": "Novinky ze světa Zaklínače: hry, rozšíření a Zaklínač 4."},
+    {"slug": "cyberpunk", "nazev": "Cyberpunk", "popis": "Cyberpunk 2077, Phantom Liberty a Cyberpunk 2."},
+    {"slug": "studio", "nazev": "Studio", "popis": "Zprávy o společnosti CD PROJEKT RED, jejích plánech a technologiích."}
+  ],
+  "prispevky": [
+    {
+      "slug": "tech-demo-zaklinace-4-v-unreal-engine-5",
+      "nazev": "Tech demo Zaklínače 4 v Unreal Engine 5",
+      "soubor": "prispevky/tech-demo-zaklinace-4-v-unreal-engine-5.html",
+      "datum": "2025-06-03 18:00:00",
+      "kategorie": ["zaklinac", "studio"],
+      "stitky": ["Zaklínač 4", "Unreal Engine 5", "Ciri", "Kovir"],
+      "obrazek": "zaklinac-4-kovir-hory"
+    },
+    {
+      "slug": "zaklinac-4-miri-na-rok-2028",
+      "nazev": "Zaklínač 4 míří na rok 2028",
+      "soubor": "prispevky/zaklinac-4-miri-na-rok-2028.html",
+      "datum": "2026-08-24 12:00:00",
+      "kategorie": ["zaklinac", "studio"],
+      "stitky": ["Zaklínač 4", "Ciri", "datum vydání"],
+      "obrazek": "zaklinac-4-ciri-kelpie"
+    },
+    {
+      "slug": "songs-of-the-past-geralt-se-vraci",
+      "nazev": "Songs of the Past: Geralt se vrací v roce 2027",
+      "soubor": "prispevky/songs-of-the-past-geralt-se-vraci.html",
+      "datum": "2026-08-25 19:00:00",
+      "kategorie": ["zaklinac"],
+      "stitky": ["Zaklínač 3", "Geralt", "rozšíření"],
+      "obrazek": "zaklinac-3-velen-krajina"
+    },
+    {
+      "slug": "vysel-zaklinac-3-remastered",
+      "nazev": "Vyšel Zaklínač 3 Remastered",
+      "soubor": "prispevky/vysel-zaklinac-3-remastered.html",
+      "datum": "2026-09-29 15:00:00",
+      "kategorie": ["zaklinac"],
+      "stitky": ["Zaklínač 3", "Remastered", "Geralt"],
+      "obrazek": "zaklinac-3-novigrad"
+    }
+  ],
+  "menu": {
+    "nazev": "Hlavní menu",
+    "umisteni": "hlavni",
+    "polozky": [
+      {"titulek": "Úvod", "stranka": "uvod"},
+      {"titulek": "Hry", "odkaz": "/#sekce-webu", "podpolozky": [
+        {"titulek": "Zaklínač 4", "stranka": "zaklinac-4"},
+        {"titulek": "Sága Zaklínač", "stranka": "saga-zaklinac"},
+        {"titulek": "Cyberpunk a budoucnost", "stranka": "cyberpunk-a-budoucnost"}
+      ]},
+      {"titulek": "Studio", "stranka": "studio"},
+      {"titulek": "Galerie", "stranka": "galerie"},
+      {"titulek": "Novinky", "stranka": "novinky"},
+      {"titulek": "Kontakt", "stranka": "kontakt"},
+      {"titulek": "Oficiální weby", "odkaz": "/zdroje/#oficialni-weby", "podpolozky": [
+        {"titulek": "CD PROJEKT RED", "externi": "https://www.cdprojektred.com/"},
+        {"titulek": "The Witcher", "externi": "https://www.thewitcher.com/"},
+        {"titulek": "Cyberpunk 2077", "externi": "https://www.cyberpunk.net/"},
+        {"titulek": "GOG", "externi": "https://www.gog.com/"}
+      ]}
+    ]
+  },
+  "formular": {
+    "nazev": "Medailon – kontaktní formulář",
+    "predmety": ["Dotaz", "Návrh na článek", "Chyba na webu", "Jiné"],
+    "dekujeme": "Děkujeme, zpráva dorazila. Odpovíme vám co nejdříve na zadaný e-mail."
+  },
+  "anketa": {
+    "nazev": "Medailon – anketa o novinkách",
+    "otazka": "Na kterou novinku od CD PROJEKT RED se těšíte nejvíc?",
+    "odpovedi": ["Zaklínač 4", "Songs of the Past", "Cyberpunk 2", "Remake prvního Zaklínače", "Project Hadar"]
+  }
+}

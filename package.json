@@ -1,0 +1,17 @@
+{
+  "name": "medailon",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Medailon – neoficiální fanouškovský web o hrách CD PROJEKT RED (školní projekt MSI3)",
+  "author": "[Jméno Příjmení]",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "web": "wp-playground-cli server --blueprint=local/blueprint.json --mount=./theme/medailon:/wordpress/wp-content/themes/medailon --mount=./plugin/medailon-setup:/wordpress/wp-content/plugins/medailon-setup --login --php=8.3",
+    "web:php81": "wp-playground-cli server --blueprint=local/blueprint.json --mount=./theme/medailon:/wordpress/wp-content/themes/medailon --mount=./plugin/medailon-setup:/wordpress/wp-content/plugins/medailon-setup --login --php=8.1 --port=9401",
+    "web:zipy": "wp-playground-cli server --blueprint=local/blueprint-zipy.json --blueprint-may-read-adjacent-files --mount=./dist:/medailon-dist --login --php=8.3 --port=9402"
+  },
+  "devDependencies": {
+    "@wp-playground/cli": "3.1.68",
+    "vnu-jar": "26.12.12"
+  }
+}
