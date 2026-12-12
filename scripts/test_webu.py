@@ -143,7 +143,7 @@ def test_verejne(prohlizec, web):
     formular.locator("input[name='email-1']").fill("test@example.cz")
     formular.locator("select[name='select-1']").evaluate("(e) => { e.value = 'Návrh na článek'; e.dispatchEvent(new Event('change', {bubbles: true})); }")
     formular.locator("textarea[name='textarea-1']").fill("Testovací zpráva z automatického testu.")
-    formular.locator("input[name='gdprcheckbox-1']").check(force=True)
+    formular.locator("input[name='gdprcheckbox-1']").check()
     formular.locator("button[type=submit], .forminator-button-submit").first.click()
     s.wait_for_timeout(4000)
     zprava = s.locator(".forminator-response-message").first.inner_text() if s.locator(".forminator-response-message").count() else ""
