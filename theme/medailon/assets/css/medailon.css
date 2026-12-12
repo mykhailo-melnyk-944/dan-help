@@ -373,12 +373,12 @@ hr {
 }
 
 .menu a:hover,
-.menu .current-menu-item > a,
+.menu .current-menu-item:not(.menu-item-type-custom) > a,
 .menu .current-menu-ancestor > a {
 	color: var(--gold);
 }
 
-.menu .current-menu-item > a {
+.menu .current-menu-item:not(.menu-item-type-custom) > a {
 	text-decoration: underline;
 	text-decoration-color: var(--accent-light);
 	text-decoration-thickness: 2px;
@@ -809,11 +809,16 @@ hr {
 	max-width: var(--sirka);
 }
 
-.karty {
+.karty,
+.karty > .wp-block-group__inner-container {
 	display: grid;
 	grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
 	gap: 1rem;
 	margin-bottom: 2rem;
+}
+
+.karty:has(> .wp-block-group__inner-container) {
+	display: block;
 }
 
 .karta {
@@ -1518,6 +1523,7 @@ hr {
 		opacity: 1;
 		visibility: visible;
 		transform: translateY(0);
+		transition-duration: 200ms, 200ms, 0s;
 	}
 
 	.menu .sub-menu a {
