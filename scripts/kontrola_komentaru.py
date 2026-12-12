@@ -1,4 +1,6 @@
+import io
 import re
+import tokenize
 import sys
 from pathlib import Path
 
@@ -71,10 +73,10 @@ def kontroluj(cesta):
     elif pripona == ".js":
         nalezy += nalezy_c_styl(text, True, False)
     elif pripona == ".py":
-        for cislo, obsah in enumerate(text.splitlines(), 1):
-            bez_retezcu = re.sub(r"(\"[^\"]*\"|'[^']*')", "", obsah)
-            if "#" in bez_retezcu:
-                nalezy.append(sum(len(r) + 1 for r in text.splitlines()[: cislo - 1]))
+        radky = text.splitlines(keepends=True)
+        for token in tokenize.generate_tokens(io.StringIO(text).readline):
+            if token.type == tokenize.COMMENT:
+                nalezy.append(sum(len(r) for r in radky[: token.start[0] - 1]) + token.start[1])
     elif pripona == ".html":
         for shoda in re.finditer(r"<script\b[^>]*>(.*?)</script>", text, re.S):
             nalezy += [shoda.start(1) + p for p in nalezy_c_styl(shoda.group(1), True, False)]
