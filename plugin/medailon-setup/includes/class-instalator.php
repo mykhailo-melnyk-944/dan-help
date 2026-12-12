@@ -385,6 +385,7 @@ class Medailon_Instalator {
 				'formName'             => $nastaveni['nazev'],
 				'form-style'           => 'none',
 				'honeypot'             => 'true',
+				'custom_sequence_enabled' => false,
 				'enable-ajax'          => 'true',
 				'store_submissions'    => '1',
 				'submission-behaviour' => 'behaviour-thankyou',
