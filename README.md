@@ -32,3 +32,7 @@ Neoficiální fanouškovský web o hrách CD PROJEKT RED. Školní projekt MSI3 
 8. [Zdroje](docs/ZDROJE.md)
 
 Toto je neoficiální fanouškovské dílo, které není schváleno ani podporováno společností CD PROJEKT RED.
+
+## Druhý web: Garáž Peräjärvi (My Summer Car)
+
+Ve složce [`sasa/`](sasa/) je druhý web, tentokrát o hře My Summer Car a postavený čistě ve WordPressu (šablona Twenty Twenty-Five, blokový editor, Forminator, import přes Nástroje → Import). Návod: [sasa/NAVOD.pdf](sasa/NAVOD.pdf).

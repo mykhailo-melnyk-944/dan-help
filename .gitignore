@@ -19,3 +19,4 @@ backups/
 *.log
 .DS_Store
 Thumbs.db
+sasa/local/posledni-sestaveni.json

@@ -1,0 +1,77 @@
+{
+  "nazev": "Garáž Peräjärvi",
+  "popis": "Neoficiální fanouškovský web o hře My Summer Car",
+  "autor": "[Jméno Příjmení]",
+  "stranky": [
+    {"slug": "uvod", "titulek": "Úvod", "soubor": "uvod.html"},
+    {"slug": "o-hre", "titulek": "O hře", "soubor": "o-hre.html"},
+    {"slug": "satsuma", "titulek": "Satsuma", "soubor": "satsuma.html"},
+    {"slug": "vozidla", "titulek": "Vozidla", "soubor": "vozidla.html"},
+    {"slug": "svet-hry", "titulek": "Svět hry", "soubor": "svet-hry.html"},
+    {"slug": "my-winter-car", "titulek": "My Winter Car", "soubor": "my-winter-car.html"},
+    {"slug": "galerie", "titulek": "Galerie", "soubor": "galerie.html"},
+    {"slug": "novinky", "titulek": "Novinky", "soubor": "novinky.html"},
+    {"slug": "kontakt", "titulek": "Kontakt", "soubor": "kontakt.html"},
+    {"slug": "zdroje", "titulek": "Zdroje a info", "soubor": "zdroje.html"}
+  ],
+  "uvodni_stranka": "uvod",
+  "stranka_prispevku": "novinky",
+  "kategorie": [
+    {"slug": "my-summer-car", "nazev": "My Summer Car"},
+    {"slug": "my-winter-car", "nazev": "My Winter Car"},
+    {"slug": "rady", "nazev": "Rady a tipy"}
+  ],
+  "prispevky": [
+    {"slug": "my-summer-car-vysel-v-plne-verzi", "titulek": "My Summer Car vyšel v plné verzi", "soubor": "my-summer-car-vysel-v-plne-verzi.html", "datum": "2026-12-01 10:00:00", "kategorie": "my-summer-car", "stitky": ["vydání", "Steam"]},
+    {"slug": "my-winter-car-ma-stranku-na-steamu", "titulek": "My Winter Car má stránku na Steamu", "soubor": "my-winter-car-ma-stranku-na-steamu.html", "datum": "2026-12-03 10:00:00", "kategorie": "my-winter-car", "stitky": ["Steam", "pokračování"]},
+    {"slug": "my-winter-car-v-predbeznem-pristupu", "titulek": "My Winter Car vstoupil do předběžného přístupu", "soubor": "my-winter-car-v-predbeznem-pristupu.html", "datum": "2026-12-06 10:00:00", "kategorie": "my-winter-car", "stitky": ["vydání", "pokračování"]},
+    {"slug": "pet-rad-pro-prvni-tyden", "titulek": "Pět rad pro první týden v My Summer Car", "soubor": "pet-rad-pro-prvni-tyden.html", "datum": "2026-12-10 10:00:00", "kategorie": "rady", "stitky": ["začátečníci", "Satsuma"]}
+  ],
+  "galerie": {
+    "satsuma": [
+      {"soubor": "satsuma-dily-v-garazi.webp", "sem_patri": "Satsuma jako hromada dílů v garáži", "alt": "Rozebraná Satsuma v garáži, kolem ní díly na podlaze", "popisek": "Začátek léta: karoserie a stovky dílů"},
+      {"soubor": "satsuma-motor.webp", "sem_patri": "Složený motor Satsumy", "alt": "Složený motor Satsumy připravený k montáži", "popisek": "Motor složený mimo auto"},
+      {"soubor": "satsuma-hotova.webp", "sem_patri": "Hotová Satsuma před domem", "alt": "Dokončená Satsuma zaparkovaná před domem", "popisek": "Hotovo – a teď na technickou kontrolu"}
+    ],
+    "vozidla": [
+      {"soubor": "vozidla-hayosiko.webp", "sem_patri": "Dodávka Hayosiko u domu", "alt": "Dodávka Hayosiko zaparkovaná u domu", "popisek": "Strýcova dodávka Hayosiko"},
+      {"soubor": "vozidla-kekmet.webp", "sem_patri": "Traktor Kekmet s vlekem dřeva", "alt": "Traktor Kekmet s vlekem naloženým dřevem", "popisek": "Kekmet při rozvozu dřeva"},
+      {"soubor": "vozidla-jonnez.webp", "sem_patri": "Moped Jonnez ES na silnici", "alt": "Moped Jonnez ES na prašné silnici", "popisek": "Jonnez ES – první dopravní prostředek"}
+    ],
+    "kraj": [
+      {"soubor": "kraj-sauna.webp", "sem_patri": "Sauna u domu", "alt": "Rozpálená sauna v domě u jezera", "popisek": "Sauna proti stresu i špíně"},
+      {"soubor": "kraj-jezero.webp", "sem_patri": "Jezero Peräjärvi při západu slunce", "alt": "Jezero Peräjärvi s lesem na protějším břehu", "popisek": "Letní večer u jezera"},
+      {"soubor": "kraj-vesnice.webp", "sem_patri": "Obchod ve vesnici", "alt": "Obchod ve vesnici s autem na parkovišti", "popisek": "Cesta pro párky a pivo"}
+    ]
+  },
+  "skupiny": {"satsuma": "Stavba Satsumy", "vozidla": "Vozidla", "kraj": "Život u jezera"},
+  "menu": [
+    {"nazev": "Úvod", "url": "/"},
+    {"nazev": "Hra", "url": "/o-hre/", "podmenu": [
+      {"nazev": "O hře", "url": "/o-hre/"},
+      {"nazev": "Satsuma", "url": "/satsuma/"},
+      {"nazev": "Vozidla", "url": "/vozidla/"},
+      {"nazev": "Svět hry", "url": "/svet-hry/"}
+    ]},
+    {"nazev": "My Winter Car", "url": "/my-winter-car/"},
+    {"nazev": "Galerie", "url": "/galerie/"},
+    {"nazev": "Novinky", "url": "/novinky/"},
+    {"nazev": "Kontakt", "url": "/kontakt/"},
+    {"nazev": "Odkazy ven", "url": "https://store.steampowered.com/app/516750/My_Summer_Car/", "externi": true, "podmenu": [
+      {"nazev": "My Summer Car na Steamu", "url": "https://store.steampowered.com/app/516750/My_Summer_Car/", "externi": true},
+      {"nazev": "My Winter Car na Steamu", "url": "https://store.steampowered.com/app/4164420/My_Winter_Car/", "externi": true},
+      {"nazev": "Kanál autora na YouTube", "url": "https://www.youtube.com/@Petrooli", "externi": true},
+      {"nazev": "Wikipedie (anglicky)", "url": "https://en.wikipedia.org/wiki/My_Summer_Car", "externi": true}
+    ]}
+  ],
+  "formular": {
+    "nazev": "Kontaktní formulář",
+    "temata": ["Dotaz", "Tip na článek", "Chyba na webu", "Vlastní snímek do galerie", "Jiné"],
+    "hlaska": "Děkujeme, zpráva dorazila. Ozveme se co nejdřív."
+  },
+  "anketa": {
+    "nazev": "Oblíbené vozidlo",
+    "otazka": "Které vozidlo z My Summer Car máte nejradši?",
+    "moznosti": ["Satsuma", "Hayosiko", "Ferndale", "Kekmet", "Jonnez ES", "Loďka"]
+  }
+}
