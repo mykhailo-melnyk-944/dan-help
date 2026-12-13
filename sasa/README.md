@@ -5,6 +5,7 @@ Neoficiální fanouškovský web o hře My Summer Car. Školní projekt MSI3 pos
 - **Autor:** [Jméno Příjmení], třída [třída]
 - **Živý web:** [doplní se po nasazení]
 - **Návod:** [NAVOD.pdf](NAVOD.pdf) (zdroj `docs/NAVOD.md`)
+- **Spuštění na počítači:** `npm install`, pak `npm run sasa` → http://127.0.0.1:9410 (`npm run web` spouští Medailon)
 
 ## Rychlé nasazení
 

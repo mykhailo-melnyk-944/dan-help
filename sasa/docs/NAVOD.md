@@ -160,20 +160,15 @@ Tahle cesta se hodí, když import nejde použít, nebo když chcete učiteli uk
 
 ## 8. Lokální spuštění a sestavení exportu
 
-Pro vyzkoušení na vlastním počítači stačí Node.js (Docker ani PHP nejsou potřeba). V kořeni repozitáře:
+Pro vyzkoušení na vlastním počítači stačí Node.js (Docker ani PHP nejsou potřeba). Jednou spusťte `npm install` a pak (z kořene repozitáře nebo ze složky `sasa`):
 
-```text
-npm install
-npx wp-playground-cli server --blueprint=sasa/local/blueprint.json --login --port=9501 --mount-dir sasa /sasa
-```
+| Příkaz | Co udělá | Adresa |
+|---|---|---|
+| `npm run sasa` | spustí hotový web Garáž Peräjärvi | <http://127.0.0.1:9410> |
+| `npm run sasa:import` | čistý český WordPress s Twenty Twenty-Five, Forminatorem a importérem, připravený na import podle kapitoly 3.3 | <http://127.0.0.1:9411> |
+| `npm run sasa:export` | znovu sestaví `export/garaz-perajarvi.xml` po úpravě textů v `obsah/` | – |
 
-Otevře se čerstvý český WordPress s aktivní šablonou Twenty Twenty-Five, Forminatorem a importérem. Pak import podle kapitoly 3.3, nebo automaticky: `python sasa/nastroje/import_jako_student.py http://127.0.0.1:9501`.
-
-Když upravíte texty v `obsah/`, export se sestaví znovu příkazem:
-
-```text
-npx wp-playground-cli run-blueprint --blueprint=sasa/local/blueprint-sestaveni.json --mount-dir sasa /sasa
-```
+Pozor: `npm run web` spouští první projekt (Medailon), ne tento web. Server se zastaví klávesami Ctrl+C. Import na čistém WordPressu jde vyzkoušet i automaticky: `python sasa/nastroje/import_jako_student.py http://127.0.0.1:9411`.
 
 Skript `nastroje/sestav_web.php` se spouští jen v tomto lokálním WordPressu: nahraje obrázky, vytvoří stránky, formulář, záhlaví a styly a uloží export do `export/garaz-perajarvi.xml`. Na hosting se nenahrává. Další pomůcky: `nastroje/vytvor_obrazky.py` (zástupné obrázky), `nastroje/screenshoty.py` (screenshoty v šířkách 375, 768 a 1280 px).
 
